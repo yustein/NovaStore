@@ -389,10 +389,10 @@ Secutor is a local-first secure packet utility. It keeps private keys inside enc
 
 - Package: `com.lenomila.cipherpacket`
 - Category: `Communication`
-- Version: `0.2.9` / code `12`
+- Version: `0.2.10` / code `13`
 - Description: Secutor is a local-first secure packet utility. It keeps private keys inside encrypted on-device real or decoy vaults, creates transport-neutral encrypted packet files/text with X25519 + ML-KEM-768 hybrid encryption and Ed25519 + ML-DSA-65 signatures, supports AES-GCM or ChaCha20-Poly1305 payloads, sequence/replay protection, encrypted attachment chunks with responsive background handling, large attachment packet output that avoids rendering multi-megabyte packet text on screen, self-destruct policies with a one-minute read window, local Shamir recovery, multiple identities, optional emergency key destruction, restricted-message screenshot blocking, public invites, detailed guided Help, 13 supported app languages, device-credential unlock fallback on modern Android, and offline transport handoff without accounts or Internet permission.
-- Download: <https://github.com/yustein/NovaStore/releases/download/secutor-v0.2.9/Secutor-v0.2.9.apk>
-- APK SHA-256: `d7ea5df057c4a17c077c592d73eb9a166f946d671101bc86106477772afa80ff`
+- Download: <https://github.com/yustein/NovaStore/releases/download/secutor-v0.2.10/Secutor-v0.2.10.apk>
+- APK SHA-256: `ccc134ebc5514aed6fa29a7fc53f5bd40a7c54571d1986b796e85b22b5276151`
 - Signing certificate SHA-256: `8000fe523bca58de61b5e18578e1427e69ba8b852c4b5dc53eb5c6dc12878a26`
 
 ### Solar Flyover
